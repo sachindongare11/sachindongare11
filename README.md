@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Sachin Dongare
 
-I’m an **Applied AI Researcher / Data Scientist** with a strong belief that **classical Machine Learning and statistical reasoning still outperform GenAI in many real-world, high-impact domains** — especially when data quality, interpretability, and robustness matter.
+I’m an **Applied AI Researcher / Data Scientist** with a strong belief that **classical Machine Learning and statistical reasoning still outperform GenAI in many real-world, high-impact domains**  especially when data quality, interpretability, and robustness matter.
 
 My work sits at the intersection of **ML theory, experimentation, and practical deployment**, with hands-on experience across NLP, LLM-based systems, and end-to-end ML pipelines.
 
